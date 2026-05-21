@@ -1,0 +1,85 @@
+# Copyright (C) 2025 Plugin Envision
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Envision Icon Box Block 0.01\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/icon-box\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-08-04T02:30:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: icon-box\n"
+
+#. Plugin Name of the plugin
+msgid "Envision Icon Box Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://pluginenvision.com/plugins/icon-box"
+msgstr ""
+
+#. Description of the plugin
+msgid "Add your icon into your website"
+msgstr ""
+
+#. Author of the plugin
+msgid "Plugin Envision"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://pluginenvision.com"
+msgstr ""
+
+#: build/block.json
+msgctxt "block title"
+msgid "Icon Box"
+msgstr ""
+
+#: build/block.json
+msgctxt "block description"
+msgid "Display stylish icon on your page."
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "icon block"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "icon library"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "font awesome icons"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "bootstrap icons"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "icon picker"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "select icon"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "add icons"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "svg icons"
+msgstr ""
