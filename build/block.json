@@ -1,10 +1,11 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
-  "apiVersion": 2,
+  "apiVersion": 3,
   "name": "evib/icon-box",
-  "version": "0.01",
+  "version": "0.02",
   "title": "Icon Box",
   "description": "Display stylish icon on your page.",
+  "icon": "dashicons-info",
   "keywords": [
     "icon block",
     "icon library",
@@ -64,7 +65,7 @@
       }
     },
     "alignment": {
-      "type": "string",
+      "type": "object",
       "default": {
         "desktop": "center",
         "tablet": "",
@@ -86,14 +87,14 @@
           "hover": ""
         },
         "frame": {
-          "radius": "50%",
           "normal": {
             "radius": "50px 50px 50px 50px"
           }
         },
         "animation": {
           "type": ""
-        }
+        },
+        "transitions": "color 0.5s ease 0s, background 0.5s ease 0s, border 0.5s ease 0s, border-radius 0.5s ease 0s, box-shadow 0.5s ease 0s, text-shadow 0.5s ease 0s, transform 0.5s ease 0s, opacity 0.5s ease 0s"
       }
     }
   },
@@ -108,9 +109,15 @@
     "attributes": {},
     "viewportWidth": 200
   },
-  "editorScript": "file:./editor.js",
-  "editorStyle": "file:./editor.css",
-  "style": "file:./script.css",
+  "editorScript": [
+    "file:./editor.js",
+    "aos"
+  ],
+  "editorStyle": [
+    "file:./editor.css",
+    "aos"
+  ],
+  "style": "file:./view.css",
   "render": "file:./render.php",
-  "script": "file:./script.js"
+  "viewScript": "file:./view.js"
 }

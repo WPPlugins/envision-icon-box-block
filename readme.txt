@@ -3,13 +3,13 @@ Contributors: pluginenvision
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, feature block, info box block, icon list, font awesome
 Requires at least: 6.5
-Tested up to: 7.0
-Stable tag: 0.01
+Tested up to: 6.9
+Stable tag: 0.02
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Icon Box is a straightforward block for the Gutenberg editor that lets you place a stylish icon with a fully customizable box.
+Icon Box is a straightforward block for the Gutenberg editor that lets you place a stylish icon with text inside a fully customizable box.
 
 == Description ==
 
@@ -36,19 +36,47 @@ Our goal was to make it incredibly flexible without overwhelming users with opti
 
 Download the Icon Box plugin today and take your website to the next level!
 
-**🌟 Unlock More Flexibility! Use the [Blocks to ShortCode](https://pluginenvision.com/plugins/blocks-to-shortcode/) plugin to **convert any blocks into shortcodes** and embed them anywhere! 🚀**
+**🌟 Unlock More Flexibility! Use the [Blocks to Shortcode](https://pluginenvision.com/plugins/blocks-to-shortcode/) plugin to **convert any blocks into shortcodes** and embed them anywhere! 🚀**
 
 
-= Icon Box Features =
-👉 **Display icon from popular libraries**: Import the icon from built in font awesome and bootstrap libraries.
+= Key Features (Free) =
+👉 **Icon Libraries**: Import your favorite icons from built-in Font Awesome and Bootstrap libraries with ease.
 
-👉 **Colors**: Apply the normal and hover color for the icon.
+👉 **Colors & Interactivity**: Apply normal and hover colors to your icons to match your website's color scheme.
 
-👉 **Size**: Apply the icon size as well as the box width and height to match your design.
+👉 **Responsive Layout**: Adjust icon size, box width, height, and alignment natively for desktop, tablet, and mobile.
 
-👉 **Alignment**: Change the alignment of the icon box to the left, center, or right.
+👉 **Advanced Spacing**: Granular controls for padding and margin to ensure perfect positioning within your layout.
 
-👉 **Advanced Options**: Set advanced styles/options like padding, margin, background, hover background, border, shadow, transforms, transitions, animate on scroll, and more.
+👉 **Design Frames**: Add stylish backgrounds (Solid/Gradient) and border frames to your icon boxes.
+
+👉 **CSS Transforms**: Add Scale, Rotate, Skew, and Translate effects to create interactive designs.
+
+👉 **Layer & Visibility**: Control basic Z-Index, Opacity, and visibility for better element management.
+
+
+= Pro Features =
+🚀 **Custom Image Icons**: Upload your own image files (PNG, JPG, WebP) to use as unique and high-quality icons.
+
+🚀 **Advanced Image Fitting**: Professional object-fit controls (Cover, Contain, Fill) for perfect custom icon display.
+
+🚀 **Independent Dimensions**: Unlink width and height to create flexible non-square icon shapes and designs.
+
+🚀 **Icon Shadow**: Create complex, multi-layer shadow effects for icons and containers.
+
+🚀 **Responsive Order**: Take full control of your layout by reordering elements on different devices.
+
+🚀 **Background Filters**: Create stunning eye-catching effects by applying dynamic backdrop filters like blur and saturation.
+
+🚀 **Advanced Overlays**: Go beyond simple colors with overlay blend modes and backdrop filters for `Glassmorphism` effects.
+
+🚀 **Advanced Transformation**: Create continuous, looping animations like pulsing or floating effects with infinite transforms.
+
+🚀 **Advanced Scroll Animations**: Fine-tune every aspect of your scroll animations, including offset, mirroring, and custom easing.
+
+🚀 **Custom Cursors**: Enhance user experience with a wide range of custom browser cursors for any element.
+
+🚀 **Custom Attributes**: Add any HTML attribute to your blocks for enhanced functionality and third-party integrations.
 
 
 = How to use Icon Box =
@@ -60,8 +88,9 @@ Download the Icon Box plugin today and take your website to the next level!
 * For installation assistance, click on the **Installation** tab.
 
 
-= Feedback =
-- Did you find this plugin helpful or have any concerns? Do you have a feature request? [Please share your feedback with us](https://pluginenvision.com/contact 'Send feedback')
+### Feedback
+
+#### Was this plugin useful to you? Or do you have any concerns? Have a feature request? [Send us your feedback](https://pluginenvision.com/support/ 'Send your feedback')
 
 
 == Installation ==
@@ -84,7 +113,7 @@ Download the Icon Box plugin today and take your website to the next level!
 I hate slow websites, so I built this block with performance as a top priority. It's incredibly lightweight. It's only load the selected icon as svg, it's not load the icon library. So no, it won't bog down your site.
 
 = How does this work with my theme or a page builder like Elementor/Divi? =
-This is a native Gutenberg block, so it's designed to work perfectly with the standard WordPress editor and any theme that supports it. However, you can use [**Blocks to ShortCode**](https://pluginenvision.com/plugins/blocks-to-shortcode/) plugin to work any blocks anywhere.
+This is a native Gutenberg block, so it's designed to work perfectly with the standard WordPress editor and any theme that supports it. However, you can use [**Blocks to Shortcode**](https://pluginenvision.com/plugins/blocks-to-shortcode/) plugin to work any blocks anywhere.
 
 = Is this plugin compatible with my current theme? =
 This plugin is compatible with the majority of themes. However, if you encounter any issues, please don't hesitate to get in touch with us. Our support team is here to assist you in resolving any compatibility concerns.
@@ -104,5 +133,16 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 0.02 - 4th June 26 =
+* **New:** Support for Image Icons (Upload custom images as icons).
+* **New:** Independent Width & Height controls for flexible icon sizing.
+* **New:** Enhanced Icon Shadow controls with multi-layer support.
+* **New:** Advanced CSS Transforms (Hover & Infinite/Loop animations).
+* **New:** Professional Entrance Animations for improved engagement.
+* **New:** Admin Dashboard providing a centralized interface.
+* **Fix:** Data sanitization and input validation to address security vulnerabilities.
+
 = 0.01 - 6th Aug 25 =
-* Initial Release.
+* **Initial Release:** Core SVG Icon Box functionality with responsive design.
+* **New:** Integrated SVG Icon Picker with easy customization.
+* **New:** Advanced styling tab for Padding, Margin, Background, and Border customization.
