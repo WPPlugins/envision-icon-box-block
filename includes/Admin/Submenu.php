@@ -38,7 +38,7 @@ if ( !class_exists( 'Submenu' ) ) {
 
 				wp_enqueue_script( 'evib-admin-dashboard', EVIB_DIR_URL . 'build/admin/dashboard.js', $dependencies, EVIB_VERSION, true );
 
-				wp_set_script_translations( 'evib-admin-dashboard', 'icon-box-block', EVIB_DIR_PATH . 'languages' );
+				wp_set_script_translations( 'evib-admin-dashboard', 'envision-icon-box-block', EVIB_DIR_PATH . 'languages' );
 			}
 		}
 	}

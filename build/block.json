@@ -17,7 +17,7 @@
     "svg icons"
   ],
   "category": "media",
-  "textdomain": "icon-box-block",
+  "textdomain": "envision-icon-box-block",
   "attributes": {
     "align": {
       "type": "string",

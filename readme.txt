@@ -1,11 +1,11 @@
 === Icon Box Block - Insert your favorite icon with customization and design ===
 Contributors: pluginenvision
 Donate link: https://www.buymeacoffee.com/pluginenvision
-Tags: block, feature block, info box block, icon list, font awesome
+Tags: icon block, icon box, svg icons, font awesome, bootstrap icons
 Requires at least: 6.5
-Tested up to: 6.9
-Stable tag: 0.02
-Requires PHP: 7.2
+Tested up to: 7.0
+Stable tag: 0.03
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -133,6 +133,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 0.03 - 29th July 26 =
+* **Fix:** Block styles and scripts now correctly load inside the Gutenberg editor iframe when a block is first inserted from the block library (useBlockLibrarySync).
+* **Update:** SDK updated for better plugin management.
+
 = 0.02 - 4th June 26 =
 * **New:** Support for Image Icons (Upload custom images as icons).
 * **New:** Independent Width & Height controls for flexible icon sizing.
@@ -146,3 +150,18 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * **Initial Release:** Core SVG Icon Box functionality with responsive design.
 * **New:** Integrated SVG Icon Picker with easy customization.
 * **New:** Advanced styling tab for Padding, Margin, Background, and Border customization.
+
+
+== Third-Party Libraries ==
+
+= Freemius SDK =
+* **Source:** [https://freemius.com/](https://freemius.com/)
+* **GitHub:** [https://github.com/Freemius/wordpress-sdk](https://github.com/Freemius/wordpress-sdk)
+* **License:** GPLv3 – [https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt](https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt)
+* **Purpose:** Provides opt-in usage tracking and analytics to help improve the plugin.
+
+= AOS (Animate On Scroll) =
+* **Source:** [https://michalsnik.github.io/aos/](https://michalsnik.github.io/aos/)
+* **GitHub:** [https://github.com/michalsnik/aos](https://github.com/michalsnik/aos)
+* **License:** MIT – [https://github.com/michalsnik/aos/blob/master/LICENSE](https://github.com/michalsnik/aos/blob/master/LICENSE)
+* **Purpose:** Provides smooth scroll animation effects for blocks on the frontend.
