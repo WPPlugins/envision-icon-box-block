@@ -2,36 +2,54 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Icon Box Block 0.03\n"
+"Project-Id-Version: Icon Box Block 0.04\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/envision-icon-box-block\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-02T02:16:45+00:00\n"
+"POT-Creation-Date: 2026-12-29T18:32:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.9.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: envision-icon-box-block\n"
 
 #. Plugin Name of the plugin
+#: envision-icon-box-block.php
+#: includes/Admin/Submenu.php:19
 msgid "Icon Box Block"
 msgstr ""
 
 #. Plugin URI of the plugin
+#: envision-icon-box-block.php
 msgid "https://pluginenvision.com/plugins/envision-icon-box-block"
 msgstr ""
 
 #. Description of the plugin
+#: envision-icon-box-block.php
 msgid "Insert your favorite icon with customization and design"
 msgstr ""
 
 #. Author of the plugin
+#: envision-icon-box-block.php
 msgid "Plugin Envision"
 msgstr ""
 
 #. Author URI of the plugin
+#: envision-icon-box-block.php
 msgid "https://pluginenvision.com"
+msgstr ""
+
+#: envision-icon-box-block.php:80
+msgid "Dashboard"
+msgstr ""
+
+#: envision-icon-box-block.php:84
+msgid "Get Pro"
+msgstr ""
+
+#: includes/Admin/Submenu.php:18
+msgid "Icon Box Block - Plugin Envision"
 msgstr ""
 
 #: build/block.json

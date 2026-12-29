@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="ibb-title ibb-desc">
+  <title id="ibb-title">Icon Box Block</title>
+  <desc id="ibb-desc">A square logo: a rounded box containing a solid icon tile whose glyph cycles between a check, a target and a spark, with a heading bar beneath it.</desc>
+
+  <!-- Plugin Envision — Icon Box Block. Accent: gamboge #ee9c2d.
+       Tile #fdf1e2 = color-mix(in srgb, #ee9c2d 14%, #fff). Keyline #f3ba6c = 70% tint.
+       Box outline and heading bar use #865728 = color-mix(in srgb, #ee9c2d 55%, #080222),
+       5.5:1 on the tile. Gamboge itself is only 2.0:1 there, so it is used as the solid icon
+       tile — mass, not line.
+
+       The glyph inside that tile is #080222 at 9.05:1. White would be 2.23:1, which is why it
+       is never used on gamboge anywhere in this brand.
+
+       The animation cycles the glyph rather than moving anything, because choosing an icon is
+       what this plugin actually does. Opacity returns to its starting combination at 100%, so
+       the loop has no visible seam.
+       All names are prefixed ibb- because CSS inside an inlined SVG is not scoped. -->
+  <style>
+    .ibb-g1 { animation: ibb-g1 5.4s ease-in-out infinite; }
+    .ibb-g2 { animation: ibb-g2 5.4s ease-in-out infinite; }
+    .ibb-g3 { animation: ibb-g3 5.4s ease-in-out infinite; }
+
+    @keyframes ibb-g1 { 0%, 28% { opacity: 1; } 33%, 95% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes ibb-g2 { 0%, 28% { opacity: 0; } 33%, 61% { opacity: 1; } 66%, 100% { opacity: 0; } }
+    @keyframes ibb-g3 { 0%, 61% { opacity: 0; } 66%, 95% { opacity: 1; } 100% { opacity: 0; } }
+
+    /* Reduced motion rests on the first glyph, since the other two carry opacity="0". */
+    @media (prefers-reduced-motion: reduce) {
+      .ibb-g1, .ibb-g2, .ibb-g3 { animation: none; }
+    }
+  </style>
+
+  <!-- tile -->
+  <rect width="256" height="256" rx="56" fill="#fdf1e2"/>
+  <rect x="2" y="2" width="252" height="252" rx="54" fill="none" stroke="#f3ba6c" stroke-width="4"/>
+
+  <!-- the box -->
+  <rect x="52" y="52" width="152" height="152" rx="34" fill="#ffffff" stroke="#865728" stroke-width="8"/>
+
+  <!-- the icon tile -->
+  <rect x="94" y="78" width="68" height="68" rx="20" fill="#ee9c2d"/>
+
+  <!-- the glyph, cycling -->
+  <path class="ibb-g1" d="M 112 113 L 122 123 L 145 100" fill="none" stroke="#080222"
+        stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="ibb-g2" opacity="0">
+    <circle cx="128" cy="112" r="16" fill="none" stroke="#080222" stroke-width="8"/>
+    <circle cx="128" cy="112" r="5" fill="#080222"/>
+  </g>
+  <path class="ibb-g3" opacity="0" fill="#080222"
+        d="M 128 86 C 132 106, 134 108, 154 112 C 134 116, 132 118, 128 138
+           C 124 118, 122 116, 102 112 C 122 108, 124 106, 128 86 Z"/>
+
+  <!-- heading bar -->
+  <rect x="82" y="166" width="92" height="12" rx="6" fill="#865728"/>
+</svg>

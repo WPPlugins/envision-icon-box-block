@@ -1,0 +1,33 @@
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
+
+import { Home, StartGuide, Pricing, Shortcode, Support } from '@pev-tools/Admin';
+
+import Layout from './Layout';
+import useGetInfo from '../hook/useData';
+
+const App = (props) => {
+	const info = useGetInfo(props);
+	const { plan } = info;
+	const planName = plan?.name || 'free';
+
+	return <HashRouter>
+		<Routes>
+			<Route path='/' element={<Layout {...info} />}>
+				<Route index element={<Home {...info} />} />
+
+				<Route path='welcome' element={<Home {...info} />} />
+
+				<Route path='start-guide' element={<StartGuide {...info} />} />
+
+				{'proplus' !== planName && <Route path='pricing' element={<Pricing {...info} />} />}
+
+				<Route path='shortcode' element={<Shortcode {...info} />} />
+
+				<Route path='support' element={<Support {...info} />} />
+
+				<Route path='*' element={<Navigate to='/' replace />} />
+			</Route>
+		</Routes>
+	</HashRouter>
+}
+export default App;

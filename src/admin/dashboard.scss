@@ -1,0 +1,8 @@
+/* stylelint-disable selector-id-pattern */
+:has(> #evibDashboard) > :not(#evibDashboard, .pev-fs-lite-root) {
+	height: 0;
+	display: none !important;
+	padding: 0;
+	margin: 0;
+}
+/* stylelint-enable selector-id-pattern */

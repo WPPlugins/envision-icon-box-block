@@ -16,6 +16,7 @@ if ( !function_exists( 'evib_fs' ) ) {
 				'type'					=> 'plugin',
 				'public_key'			=> 'pk_4f77312712bfa41fdbd5957a796c6',
 				'plugin_file'			=> EVIB_DIR_PATH . 'envision-icon-box-block.php',
+				'plugin_icon'			=> EVIB_DIR_URL . 'src/assets/icon.svg',
 				'is_premium'			=> false,
 				'premium_suffix'		=> 'Pro',
 				'has_premium_version'	=> true,

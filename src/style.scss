@@ -1,0 +1,25 @@
+.wp-block-evib-icon-box {
+	line-height: 0;
+
+	* {
+		box-sizing: border-box;
+	}
+
+	.evibIconBox {
+		line-height: 0;
+		display: inline-block;
+
+		.icon {
+			line-height: 1;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+
+			img,
+			svg {
+				display: inline-block;
+				z-index: 1;
+			}
+		}
+	}
+}

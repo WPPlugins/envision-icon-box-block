@@ -2,7 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "evib/icon-box",
-  "version": "0.02",
+  "version": "0.04",
   "title": "Icon Box",
   "description": "Display stylish icon on your page.",
   "icon": "dashicons-info",
